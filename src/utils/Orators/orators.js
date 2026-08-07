@@ -1,23 +1,23 @@
 
 // Imports
-import andreas from "../../assets/Orators/andreas_m_papas.jpg";
-import maria from "../../assets/Orators/maria_richards_brown.jpg";
-import rassa from "../../assets/Orators/rassa_pegahi.jpg";
-import anna from "../../assets/Orators/anna_sobanska.jpg";
-import barbara from "../../assets/Orators/barbara_de_filippis.jpg";
-import priya from "../../assets/Orators/priya_hays.jpg";
-import teresa from "../../assets/Orators/teresa_carvajal.jpg";
-import huiqin from "../../assets/Orators/huiqin_yang.jpg";
+import andreas from "../../assets/Orators/andreas_m_papas.webp";
+import maria from "../../assets/Orators/maria_richards_brown.webp";
+import rassa from "../../assets/Orators/rassa_pegahi.webp";
+import anna from "../../assets/Orators/anna_sobanska.webp";
+import barbara from "../../assets/Orators/barbara_de_filippis.webp";
+import priya from "../../assets/Orators/priya_hays.webp";
+import teresa from "../../assets/Orators/teresa_carvajal.webp";
+import huiqin from "../../assets/Orators/huiqin_yang.webp";
 
 // Banner imports
-import andreas_banner from "../../assets/Orator Banners/andreas_m_papas_banner.jpg";
-import maria_banner from "../../assets/Orator Banners/maria_richards_brown_banner.jpg";
-import rassa_banner from "../../assets/Orator Banners/rassa_pegahi_banner.jpg";
-import anna_banner from "../../assets/Orator Banners/anna_sobanska_banner.jpg";
-import barbara_banner from "../../assets/Orator Banners/barbara_de_filippis_banner.jpg";
-import priya_banner from "../../assets/Orator Banners/priya_hays_banner.jpg";
-import teresa_banner from "../../assets/Orator Banners/teresa_carvajal_banner.jpg";
-import huiqin_banner from "../../assets/Orator Banners/huiqin_yang_banner.jpg";
+import andreas_banner from "../../assets/Orator Banners/andreas_m_papas_banner.webp";
+import maria_banner from "../../assets/Orator Banners/maria_richards_brown_banner.webp";
+import rassa_banner from "../../assets/Orator Banners/rassa_pegahi_banner.webp";
+import anna_banner from "../../assets/Orator Banners/anna_sobanska_banner.webp";
+import barbara_banner from "../../assets/Orator Banners/barbara_de_filippis_banner.webp";
+import priya_banner from "../../assets/Orator Banners/priya_hays_banner.webp";
+import teresa_banner from "../../assets/Orator Banners/teresa_carvajal_banner.webp";
+import huiqin_banner from "../../assets/Orator Banners/huiqin_yang_banner.webp";
 
 export const orators = [
   {

@@ -1,13 +1,12 @@
 import React, { Suspense } from "react";
 import { MapPin, PlaneIcon, Star } from "lucide-react";
-import { visit_places } from "../utils/Venue/Venue";
 import { banner_style } from "../Styles/styles";
 import VenueMap from "../components/ui/VenueMap";
 
 
 const Venue = () => {
   return (
-    <div className="container flex flex-col justify-center items-center text-4xl font-bold">
+    <div className="w-full flex flex-col justify-center items-center text-4xl font-bold">
       <div className={`${banner_style} venue-banner`}>
                 <h1 className="text-slate-100 text-3xl sm:text-5xl md:text-6xl font-bold px-4">
                   Our Venue
@@ -29,10 +28,10 @@ const Venue = () => {
         </h3>
       </div>
 
-      <div className="flex flex-col lg:flex-row items-center my-6 gap-6">
-        <div className="lg:w-[40vw]">
+      <div className="flex flex-col lg:flex-row items-center my-6 gap-6 w-full px-4 justify-center">
+        <div className="lg:w-[40vw] max-w-2xl">
           <img
-            src="https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1396/restaurante-home-rooftop.jpg"
+            src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop"
             alt="Venue"
             loading="lazy"
             className="w-full sm:w-34 md:w-full lg:w-full h-[30vh] md:h-[40vh] lg:h-[50vh] object-cover rounded-xl"

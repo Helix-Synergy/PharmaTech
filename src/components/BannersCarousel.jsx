@@ -17,10 +17,10 @@ const Carousel = () => {
       image: banner_images.banner_three,
     },
 
-    // {
-    //   id: 4,
-    //   image: banner_images.banner_four,
-    // },
+    {
+      id: 4,
+      image: banner_images.banner_four,
+    },
 
     // {
     //   id: 5,

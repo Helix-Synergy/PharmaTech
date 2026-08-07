@@ -50,8 +50,9 @@ const ContactForm = () => {
         formData.append(key, form[key]);
       }
 
+      const apiUrl = process.env.REACT_APP_BACKEND_URL || "https://backend-code-6vqy.onrender.com";
       const response = await axios.post(
-        "https://backend-code-6vqy.onrender.com/contact",
+        `${apiUrl}/contact`,
         formData, // <-- CHANGED: Send FormData instead of raw form object
         { 
           // <-- CHANGED: Content-Type header to multipart/form-data
@@ -155,7 +156,7 @@ const ContactForm = () => {
     "International Conference on Climate Engineering",
   ];
 
-  const infiniteWebinars = [...webinars, ...webinars];
+  // const infiniteWebinars = [...webinars, ...webinars];
   const infiniteHybridConferences = [...hybridConferences, ...hybridConferences];
 
   const listScrollAreaHeight = contactFormHeight
@@ -163,7 +164,7 @@ const ContactForm = () => {
     : "400px";
 
   return (
-    <div className="w-full 2xl:max-w-[1280px] mx-auto justify-center items-center text-center">
+    <div className="w-full  mx-auto justify-center items-center text-center">
       <div className={`${banner_style} contact-banner mx-auto `}> {/* Changed to style prop if banner_style is an object */}
         <h1 className="text-slate-100 text-3xl sm:text-5xl md:text-6xl font-bold">
           Contact Us

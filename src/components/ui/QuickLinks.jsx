@@ -8,14 +8,14 @@ const links = [
     id: 'mobile',
     icon: Phone,
     label: 'Call Us',
-    href: 'tel:+13052398055',
+    href: 'tel:+17036516096',
     external: true
   },
   {
     id: 'whatsapp',
     icon: WhatsAppIcon,
     label: 'WhatsApp',
-    href: 'https://api.whatsapp.com/send/?phone=13052398055&text=Hello&type=phone_number&app_absent=0',
+    href: 'https://api.whatsapp.com/send/?phone=17036516096&text=Hello&type=phone_number&app_absent=0',
     external: true
   },
   {
@@ -29,9 +29,8 @@ const links = [
     id: 'brochure-download',
     icon: Download,
     label: 'Brochure Download',
-    href: '/PharmaTech.pdf',
-    external: true,
-    download: true
+    href: '/brochure-download',
+    external: false
   },
   {
     id: 'event-schedule',

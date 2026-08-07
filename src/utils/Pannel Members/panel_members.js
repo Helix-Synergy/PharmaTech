@@ -1,22 +1,22 @@
 
 
-import johnMaesaka from "../../assets/Pannel Members/john.jpg";
-import consolatoSergi from "../../assets/Pannel Members/consolato.jpg";
-import saadTayyab from "../../assets/Pannel Members/saad.jpg";
-import berndBlobel from "../../assets/Pannel Members/bernd.jpg";
-import murrayMooYoung from "../../assets/Pannel Members/murray.jpg";
-import valasiaIakovoglou from "../../assets/Pannel Members/valasia.jpg";
-import vladlenSlepak from "../../assets/Pannel Members/vladlen.jpg";
-import yongXiaoWang from "../../assets/Pannel Members/yong.jpg";
+import johnMaesaka from "../../assets/Pannel Members/john.webp";
+import consolatoSergi from "../../assets/Pannel Members/consolato.webp";
+import saadTayyab from "../../assets/Pannel Members/saad.webp";
+import berndBlobel from "../../assets/Pannel Members/bernd.webp";
+import murrayMooYoung from "../../assets/Pannel Members/murray.webp";
+import valasiaIakovoglou from "../../assets/Pannel Members/valasia.webp";
+import vladlenSlepak from "../../assets/Pannel Members/vladlen.webp";
+import yongXiaoWang from "../../assets/Pannel Members/yong.webp";
 
-import johnMaesaka_banner from "../../assets/Pannel Banners/john_banner.jpg";
-import consolatoSergi_banner from "../../assets/Pannel Banners/consolato_banner.jpg";
-import saadTayyab_banner from "../../assets/Pannel Banners/saad_banner.jpg";
-import berndBlobel_banner from "../../assets/Pannel Banners/bernd_banner.jpg";
-import murrayMooYoung_banner from "../../assets/Pannel Banners/murray_banner.jpg";
-import valasiaIakovoglou_banner from "../../assets/Pannel Banners/valasia_banner.jpg";
-import vladlenSlepak_banner from "../../assets/Pannel Banners/vladlen_banner.jpg";
-import yongXiaoWang_banner from "../../assets/Pannel Banners/yong_banner.jpg";
+import johnMaesaka_banner from "../../assets/Pannel Banners/john_banner.webp";
+import consolatoSergi_banner from "../../assets/Pannel Banners/consolato_banner.webp";
+import saadTayyab_banner from "../../assets/Pannel Banners/saad_banner.webp";
+import berndBlobel_banner from "../../assets/Pannel Banners/bernd_banner.webp";
+import murrayMooYoung_banner from "../../assets/Pannel Banners/murray_banner.webp";
+import valasiaIakovoglou_banner from "../../assets/Pannel Banners/valasia_banner.webp";
+import vladlenSlepak_banner from "../../assets/Pannel Banners/vladlen_banner.webp";
+import yongXiaoWang_banner from "../../assets/Pannel Banners/yong_banner.webp";
 
 export const panel_members_about = [
   {

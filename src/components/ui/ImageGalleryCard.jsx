@@ -34,7 +34,7 @@ const ImageGalleryCard = () => {
           className="h-44 w-full sm:w-[60%] object-cover rounded-xl"
         />
         <img
-          src="https://images7.alphacoders.com/723/thumb-1920-723456.jpg"
+          src="https://images7.alphacoders.com/723/thumb-1920-723456.webp"
           alt=""
           loading="lazy"
           className="h-44 w-full sm:w-40 object-cover rounded-xl"

@@ -2,24 +2,24 @@ import React, { useEffect, useState } from "react";
 import { Sparkle } from "lucide-react";
 
 
-// import pharmacology from "../assets/tracks/pharmacology.jpg";
-// import pharmaceutics from "../assets/tracks/pharmaceutics.jpg";
-// import pharmaBiotechnology from "../assets/tracks/pharmaBiotechnology.jpg";
-import pharmacognosy from "../assets/tracks/pharmacognosy.jpg";
-import pharmacovigilance from "../assets/tracks/pharmacovigilance.jpg";
-// import regulatoryAffairs from "../assets/tracks/regulatoryAffairs.jpg";
-import traditionalMedicine from "../assets/tracks/traditionalMedicine.jpg";
-import pharmaChemistry from "../assets/tracks/pharmaChemistry.jpg";
-import pharmaAnalysis from "../assets/tracks/pharmaAnalysis.jpg";
-import clinicalResearch from "../assets/tracks/clinicalResearch.jpg";
-import drugDesigning from "../assets/tracks/drugDesigning.jpg";
-import clinicalPathology from "../assets/tracks/clinicalPathology.jpg";
-import pharmacotherapeutics from "../assets/tracks/pharmacotherapeutics.jpg";
-import precisionMedicine from "../assets/tracks/precisionMedicine.jpg";
-import pharmacoepidemiology from "../assets/tracks/pharmacoepidemiology.jpg";
-import curativeTherapeutics from "../assets/tracks/curativeTherapeutics.jpg";
-import pharmacoEconomics from "../assets/tracks/pharmacoEconomics.jpg";
-import pharmaEthics from "../assets/tracks/pharmaEthics.jpg";
+// import pharmacology from "../assets/tracks/pharmacology.webp";
+// import pharmaceutics from "../assets/tracks/pharmaceutics.webp";
+// import pharmaBiotechnology from "../assets/tracks/pharmaBiotechnology.webp";
+import pharmacognosy from "../assets/tracks/pharmacognosy.webp";
+import pharmacovigilance from "../assets/tracks/pharmacovigilance.webp";
+// import regulatoryAffairs from "../assets/tracks/regulatoryAffairs.webp";
+import traditionalMedicine from "../assets/tracks/traditionalMedicine.webp";
+import pharmaChemistry from "../assets/tracks/pharmaChemistry.webp";
+import pharmaAnalysis from "../assets/tracks/pharmaAnalysis.webp";
+import clinicalResearch from "../assets/tracks/clinicalResearch.webp";
+import drugDesigning from "../assets/tracks/drugDesigning.webp";
+import clinicalPathology from "../assets/tracks/clinicalPathology.webp";
+import pharmacotherapeutics from "../assets/tracks/pharmacotherapeutics.webp";
+import precisionMedicine from "../assets/tracks/precisionMedicine.webp";
+import pharmacoepidemiology from "../assets/tracks/pharmacoepidemiology.webp";
+import curativeTherapeutics from "../assets/tracks/curativeTherapeutics.webp";
+import pharmacoEconomics from "../assets/tracks/pharmacoEconomics.webp";
+import pharmaEthics from "../assets/tracks/pharmaEthics.webp";
 import { Link } from "react-router-dom"
 export const tracks = [
   {
