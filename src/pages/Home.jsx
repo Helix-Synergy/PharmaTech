@@ -14,12 +14,10 @@ const Home = () => {
         {/* Content */}
         <div className="relative z-2 flex flex-col items-start px-1 md:px-8 mt-4 justify-center h-full text-white text-2xl md:text-3xl font-bold">
           <div className="flex flex-row items-end gap-4">
-            <h1 className="text-one text-shadow-blue-950 font-bold text-5xl md:text-6xl">
-              Oct
-            </h1>
+            <h1 className="text-one text-shadow-blue-950 font-bold text-5xl md:text-6xl"> Mar </h1>
             <div className="flex flex-col justify-center items-start leading-tight">
               <p className="text-base md:text-lg font-bold">
-                22 - 23 | 2026
+                22-23 | 2027
               </p>
               <p className="text-base md:text-lg font-bold">Singapore | Singapore City </p>
             </div>
@@ -29,7 +27,7 @@ const Home = () => {
           Advanced Pharmaceutical Sciences Forum
           </h1>
           <p className="text-2xl md:text-5xl text-slate-200">
-            PHARMATECH-2026
+            PHARMATECH-2027
           </p>
           {/* <p className="text-sm md:text-lg font-normal my-4 w-full md:w-1/2">
             There are many variations of passing available but the majority have

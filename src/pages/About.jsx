@@ -20,7 +20,7 @@ import { banner_style } from "../Styles/styles";
 const data = {
   event: {
     title: "About Us",
-    date: "25th - 27th Nov 2025",
+    date: "Mar 22-23 | 2027",
     organizer: "Helix Conferences",
     description: [
       <>
@@ -159,9 +159,9 @@ const data = {
 
 
   dates: {
-    eventDate: "25th-27th Nov 2025",
+    eventDate: "Mar 22-23 | 2027",
     venue: "Novotel Valencia, Spain",
-    registrationDeadline: "1st Nov 2025",
+    registrationDeadline: "1st Mar 2027",
   },
 };
 
@@ -176,11 +176,11 @@ const AboutPublicHealth = () => {
       </div>
 
       <h1 className="text-4xl mt-2 font-bold text-one">
-        A CONFERENCE ON PHARMATECH-2026
+        A CONFERENCE ON PHARMATECH-2027
       </h1>
       <p className="text-center text-gray-600 text-3xl mb-6">
         <strong>
-          22<sup>th</sup> - 23<sup>th</sup> Oct 2026
+          Mar 22-23 | 2027
         </strong>
       </p>
 

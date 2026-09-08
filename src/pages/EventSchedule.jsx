@@ -8,13 +8,13 @@ const Schedule = () => {
       <section className="w-full mx-auto justify-center items-center text-center">
         <div className={`${banner_style} schedule-banner `}>
           <h1 className="text-slate-100 text-3xl sm:text-5xl md:text-6xl font-bold px-4">
-            PHARMATECH - 2026
+            PHARMATECH-2027
           </h1>
         </div>
         <EventSchedule
           height={"auto"}
           name={"Download"}
-          link={"/pharmaTech_schedule.pdf"}
+          link={"/PHARMATECH 2027.pdf"}
         />
 
         {/* <a href="/pharmaceutical-event-schedule" target="_blank"></a> */}

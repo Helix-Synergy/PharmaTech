@@ -68,11 +68,11 @@ const EventSchedule = ({ height, name, link }) => {
             <p className="text-base md:text-lg font-semibold drop-shadow-sm">
               {day === 1 ? (
                 <>
-                  22<sup>th</sup> Oct 2026
+                  Mar 22-23 | 2027
                 </>
               ) : day === 2 ? (
                 <>
-                  23<sup>th</sup> Oct 2026
+                  23<sup>rd</sup> Mar 2027
                 </>
               ) : (""
                 // <>

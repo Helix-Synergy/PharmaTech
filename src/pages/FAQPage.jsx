@@ -10,21 +10,21 @@ const faqLinks = {
 
 export const faqData = [
   {
-    question: "What is PharmaTech 2026?",
+    question: "What is PHARMATECH-2027?",
     answer:
-      "PharmaTech 2026, officially known as the “Global Pharmaceutical Conference” (PharmaTech-2026), is a leading International Pharma conference organized by Helix Conferences. The event gathers Pharma Professionals, Researchers, and Industry Experts to explore innovations across the pharmaceutical landscape.",
+      "PHARMATECH-2027, officially known as the “Global Pharmaceutical Conference” (PHARMATECH-2027), is a leading International Pharma conference organized by Helix Conferences. The event gathers Pharma Professionals, Researchers, and Industry Experts to explore innovations across the pharmaceutical landscape.",
   },
   {
-    question: "When and where will PharmaTech 2026 take place?",
+    question: "When and where will PHARMATECH-2027 take place?",
     answer: "The conference will be held virtually on June 10, 2026.",
   },
   {
-    question: "What are the highlights of PharmaTech 2026?",
+    question: "What are the highlights of PHARMATECH-2027?",
     answer:
       "Networking with industry leaders, interactive workshops, and exhibitions showcasing pharma innovations and technologies.",
   },
   {
-    question: "What conference tracks are featured at PharmaTech 2026?",
+    question: "What conference tracks are featured at PHARMATECH-2027?",
     answer: (
       <>
         You can view the full list of tracks at{" "}
@@ -48,7 +48,7 @@ export const faqData = [
     ),
   },
   {
-    question: "How can I submit an abstract for PharmaTech 2026?",
+    question: "How can I submit an abstract for PHARMATECH-2027?",
     answer: (
       <>
         You can submit your abstract{" "}
@@ -75,7 +75,7 @@ export const faqData = [
       "Presentation slots typically range from 15–20 minutes. Exact timing will be confirmed after abstract approval.",
   },
   {
-    question: "Who will be attending PharmaTech 2026?",
+    question: "Who will be attending PHARMATECH-2027?",
     answer:
       "This event attracts pharma professionals, researchers, academicians, and industry leaders globally.",
   },
