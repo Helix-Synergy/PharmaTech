@@ -16,7 +16,7 @@ export const faqData = [
   },
   {
     question: "When and where will PHARMATECH-2027 take place?",
-    answer: "The conference will be held on October 22–23, 2027, in Singapore, Singapore City.",
+    answer: "The conference will be held on March 22–23, 2027, in Singapore, Singapore City.",
   },
   {
     question: "What are the highlights of PHARMATECH-2027?",
