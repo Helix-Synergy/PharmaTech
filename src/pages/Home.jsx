@@ -4,7 +4,6 @@ import HomeTemplate from "../components/HomeTemplate";
 import FlipClock from "../components/ui/FlipClock";
 
 const Home = () => {
-  // const targetDate = "2026-01-01T00:00:00";
   return (
     <>
       <div className="scroll-smooth relative h-[86vh] home flex flex-col md:flex-row py-12 scroll-x-hidden w-full">
