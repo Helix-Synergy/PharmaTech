@@ -18,7 +18,7 @@ const Home = () => {
               <p className="text-base md:text-lg font-bold">
                 22-23 | 2027
               </p>
-              <p className="text-base md:text-lg font-bold">Singapore | Singapore City </p>
+              <p className="text-base md:text-lg font-bold">Singapore | Singapore </p>
             </div>
           </div>
 

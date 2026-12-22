@@ -12,11 +12,11 @@ export const faqData = [
   {
     question: "What is PHARMATECH-2027?",
     answer:
-      "PHARMATECH-2027, officially known as the “Global Pharmaceutical Conference” (PHARMATECH-2027), is a leading International Pharma conference organized by Helix Conferences. The event gathers Pharma Professionals, Researchers, and Industry Experts to explore innovations across the pharmaceutical landscape.",
+      "PHARMATECH-2027, officially known as the “Advanced Pharmaceutical Sciences Forum” (PHARMATECH-2027), is a leading International Pharma conference organized by Helix Conferences. The event gathers Pharma Professionals, Researchers, and Industry Experts to explore innovations across the pharmaceutical landscape.",
   },
   {
     question: "When and where will PHARMATECH-2027 take place?",
-    answer: "The conference will be held on March 22–23, 2027, in Singapore, Singapore City.",
+    answer: "The conference will be held on March 22–23, 2027, in Singapore, Singapore.",
   },
   {
     question: "What are the highlights of PHARMATECH-2027?",
